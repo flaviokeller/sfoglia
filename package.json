@@ -21,10 +21,10 @@
     "prepare": "lefthook install || true"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@playwright/test": "^1.63.0",
-    "lefthook": "^2.1.15",
-    "typescript": "^5.9.3"
+    "@biomejs/biome": "^2.6.12",
+    "@playwright/test": "^1.66.1",
+    "lefthook": "^2.3.3",
+    "typescript": "^7.1.2"
   },
   "allowScripts": {
     "lefthook@2.1.12": true,
